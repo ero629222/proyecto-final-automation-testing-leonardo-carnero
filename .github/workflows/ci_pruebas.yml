@@ -1,0 +1,44 @@
+name: Suite QA Automation - Leonardo Carnero (Comision 26221)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  ejecutar-pruebas:
+    name: Pruebas UI (SauceDemo) y API (JSONPlaceholder)
+    runs-on: ubuntu-latest
+
+    env:
+      # En CI corremos sin ventana y sin pausa visual para que el pipeline vuele
+      HEADLESS: "true"
+      PAUSA_VISUAL: "0.0"
+
+    steps:
+      - name: Descargar codigo del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias del proyecto
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Ejecutar suite completa con Pytest
+        run: pytest
+
+      - name: Subir reporte HTML, logs y capturas como artefacto
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reportes-qa-leonardo-carnero
+          path: reports/
+          retention-days: 14
