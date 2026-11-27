@@ -1,0 +1,54 @@
+{
+  "comprador_valido": {
+    "nombre": "Leonardo",
+    "apellido": "Carnero",
+    "codigo_postal": "1425"
+  },
+  "productos_destacados": [
+    {
+      "slug": "sauce-labs-backpack",
+      "nombre": "Sauce Labs Backpack",
+      "precio": 29.99
+    },
+    {
+      "slug": "sauce-labs-bike-light",
+      "nombre": "Sauce Labs Bike Light",
+      "precio": 9.99
+    },
+    {
+      "slug": "sauce-labs-bolt-t-shirt",
+      "nombre": "Sauce Labs Bolt T-Shirt",
+      "precio": 15.99
+    }
+  ],
+  "formularios_invalidos": [
+    {
+      "id": "falta_nombre",
+      "nombre": "",
+      "apellido": "Carnero",
+      "codigo_postal": "1425",
+      "mensaje_esperado": "First Name is required"
+    },
+    {
+      "id": "falta_apellido",
+      "nombre": "Leonardo",
+      "apellido": "",
+      "codigo_postal": "1425",
+      "mensaje_esperado": "Last Name is required"
+    },
+    {
+      "id": "falta_codigo_postal",
+      "nombre": "Leonardo",
+      "apellido": "Carnero",
+      "codigo_postal": "",
+      "mensaje_esperado": "Postal Code is required"
+    },
+    {
+      "id": "todo_vacio",
+      "nombre": "",
+      "apellido": "",
+      "codigo_postal": "",
+      "mensaje_esperado": "First Name is required"
+    }
+  ]
+}

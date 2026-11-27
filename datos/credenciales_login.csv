@@ -1,0 +1,8 @@
+caso,usuario,clave,resultado_esperado,mensaje_error
+usuario_estandar_ok,standard_user,secret_sauce,exito,
+usuario_visual_ok,visual_user,secret_sauce,exito,
+usuario_bloqueado,locked_out_user,secret_sauce,error,"Sorry, this user has been locked out."
+credenciales_inexistentes,usuario_trucho,clave_incorrecta,error,Username and password do not match
+clave_vacia,standard_user,,error,Password is required
+usuario_vacio,,secret_sauce,error,Username is required
+ambos_vacios,,,error,Username is required
