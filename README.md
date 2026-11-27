@@ -197,7 +197,7 @@ Después de cada ejecución, toda la evidencia queda organizada en la carpeta `r
 
 ## 8. Integración Continua (GitHub Actions) y Flujo Git
 
-- Cada `push` o `Pull Request` hacia `main` dispara automáticamente el workflow [ci_pruebas.yml](.github/workflows/ci_pruebas.yml), que corre la suite completa en Ubuntu + Chrome Headless y sube la carpeta `reports/` como artefacto descargable (`reportes-qa-leonardo-carnero`).
+- Cada `push` o `Pull Request` hacia `main` dispara automáticamente el workflow [ci_pruebas.yml](.github/workflows/ci_pruebas.yml), que corre la suite completa en Ubuntu + Chrome Headless y sube la carpeta `reports/` como artefacto descargable (`reportes-qa`).
 - El proyecto fue construido siguiendo un flujo ordenado de ramas por funcionalidad (`feat/base-y-config`, `feat/pom-y-pruebas-ui`, `feat/pruebas-api`, `feat/ci-y-documentacion`) integradas a `main` mediante merges explícitos y mensajes bajo el estándar **Conventional Commits**.
 
 ---
