@@ -25,6 +25,7 @@ from config.entorno import (
 )
 from pages.pagina_login import PaginaLogin
 from utils.capturas import convertir_imagen_a_base64, guardar_captura_fallo
+from utils.cliente_api import ClienteAPI
 from utils.registro_log import obtener_logger
 
 log = obtener_logger("conftest")
@@ -97,6 +98,14 @@ def sesion_iniciada(navegador):
     """Deja el navegador ya autenticado con standard_user en el catalogo."""
     PaginaLogin(navegador).abrir().iniciar_sesion(USUARIO_ESTANDAR, CLAVE_ESTANDAR)
     return navegador
+
+
+@pytest.fixture(scope="function")
+def cliente_api():
+    """Entrega un cliente HTTP independiente por cada test de API y cierra la sesion al salir."""
+    cliente = ClienteAPI()
+    yield cliente
+    cliente.cerrar()
 
 
 @pytest.hookimpl(hookwrapper=True)
