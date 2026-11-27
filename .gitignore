@@ -1,0 +1,22 @@
+# Entornos virtuales y compilados de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Reportes y evidencias generadas en cada corrida (conservamos los .gitkeep)
+reports/*.html
+reports/*.log
+reports/screenshots/*.png
+
+# Archivos de editor y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Consignas y material de referencia locales (no forman parte del repo)
+Entrega Final de Proyecto.txt
+QA_ Modelo de entregable.pdf
