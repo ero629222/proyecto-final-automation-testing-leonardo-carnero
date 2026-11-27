@@ -1,0 +1,30 @@
+{
+  "consultas_existentes": [
+    {"id": 1, "userId": 1},
+    {"id": 12, "userId": 2},
+    {"id": 25, "userId": 3}
+  ],
+  "nuevas_publicaciones": [
+    {
+      "id_caso": "post_qa_automation",
+      "title": "Pruebas de API con Pytest y Requests - Leonardo Carnero",
+      "body": "Validando creacion de recursos REST para la entrega final de la comision 26221.",
+      "userId": 1
+    },
+    {
+      "id_caso": "post_pom_selenium",
+      "title": "Page Object Model aplicado en SauceDemo",
+      "body": "Separando la logica de pantallas de las aserciones para que el codigo sea mantenible.",
+      "userId": 2
+    }
+  ],
+  "actualizacion_put": {
+    "id": 1,
+    "title": "Titulo reemplazado por completo con PUT",
+    "body": "Cuerpo actualizado desde la suite de automatizacion de Leonardo Carnero.",
+    "userId": 1
+  },
+  "actualizacion_patch": {
+    "title": "Solo ajustamos el titulo con PATCH"
+  }
+}
